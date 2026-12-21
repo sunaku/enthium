@@ -4,13 +4,13 @@
 [Promethium] in the spirit of [Engrammer].  It commemorates [Engram 2.0] and
 [Dvorak] with CIEA and HTNS on the home row, respectively, while optimizing
 punctuation and symbol placement for programming and application shortcuts,
-including HJKL for Vim navigation, `-=` for zooming, and `./` for file paths.
+including HJKL and `,;` for Vim navigation as well as Ctrl`-=` for zooming.
 
 ![Heatmap of this layout by Valorance, adapted from Oxeylyzer.](heatmap.png)
 
-      q y u o ; x l d p z
+      q y u o / x l d p z
     b c i e a , k h t n s w
-      ' - = . / j m g f v
+      ' - = . ; j m g f v
                 r
 
 [Promethium]: https://reddit.com/r/KeyboardLayouts/comments/1g66ivi
@@ -76,13 +76,13 @@ See [my blog post] for a closer look at Enthium's design process and evolution.
 * `-` and `=` are clustered for intuitive zoom out/in shortcuts with Ctrl.
   They are also positioned to the left of `>` for typing `->` and `=>`.
 
-* `.` and `/` are clustered for relative file paths such as `./` and `../`.
+* `/` is on the upper row, bringing `?` (Shift-`/`) closer to `!` for `?!`.
 
 * `,` is stacked above `.` on conventional row-staggered keyboards, allowing
   `<>` to be typed by raking down while simultaneously holding the Shift key.
 
-* `;` and `,` are stacked for cycling through f/F/t/T jump targets in Vim,
-  mirroring the relative ordering of L and H for horizontal cursor movement.
+* `,` and `;` are stacked for cycling through f/F/t/T jump targets in Vim,
+  mirroring the relative ordering of K and J for vertical cursor movement.
 
 * B/E/W, I/A, K/J, Ctrl-P/N, and T/F physically align with Vim directions.
 
